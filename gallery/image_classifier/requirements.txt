@@ -1,5 +1,5 @@
-streamlit==0.52.2
+streamlit==1.54.0
 numpy==1.17.2
-Keras==2.3.1
+Keras==3.13.2
 Pillow==6.2.0
-tensorflow==2.0.1
+tensorflow==2.12.1
